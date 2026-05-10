@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="dcasagalloT2.Views.vHome"
+             Title="">
+
+    <ContentPage.Resources>
+        <Style x:Key="estiloTitulo" TargetType="Label">
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="FontAttributes" Value="Bold" />
+            <Setter Property="TextColor" Value="Salmon" />
+            <Setter Property="VerticalOptions" Value="Center" />
+            <Setter Property="HorizontalOptions" Value="Center" />
+        </Style>
+
+        <Style x:Key="estiloLabel" TargetType="Label">
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="TextColor" Value="NavajoWhite" />
+            <Setter Property="VerticalOptions" Value="Center" />
+            <Setter Property="HorizontalOptions" Value="Start" />
+        </Style>
+
+        <Style x:Key="estiloBoton" TargetType="Button">
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="TextColor" Value="Black" />
+            <Setter Property="BackgroundColor" Value="DarkOrange" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="HeightRequest" Value="50" />
+        </Style>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10"
+                             Spacing="15">
+
+            <Image Source="iesslogo.png"
+                   WidthRequest="200"/>
+
+            <Label Text="Ventana de usuarios"
+                   Style="{StaticResource estiloTitulo}" />
+
+            <Label x:Name="lblIdentificación"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblNombres"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblApellidos"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblFecha"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblCorreo"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblSalario"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Label x:Name="lblAporteIESS"
+                   Style="{StaticResource estiloLabel}" />
+
+            <Button x:Name="btnGuardar"
+                    Text="Exportar información"
+                    Style="{StaticResource estiloBoton}"
+                    Clicked="btnGuardar_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
